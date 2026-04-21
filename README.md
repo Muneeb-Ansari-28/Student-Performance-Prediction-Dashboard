@@ -9,14 +9,8 @@ The project includes:
 - Bootstrap-based uncertainty estimates (95% CI for MAE)
 - A Streamlit dashboard for interactive evaluation and result visualization
 
-## Project Name
-
-**Recommended name:** **GradeCast**
-
-Alternative names:
-- MarksMind
-- ScoreSight
-- ExamPulse
+# Video Demonstration
+https://github.com/user-attachments/assets/96223e88-f7cf-4b86-ac6a-68a55f8e0dbb
 
 ## Problem Statement
 
@@ -109,7 +103,3 @@ During/after notebook execution, the following visual artifacts may be produced 
 
 - If `cleaned_marks_dataset_updated.csv` or `model_results_summary.csv` are missing, run the notebook first.
 - Some train vs test differences (especially Random Forest) suggest possible overfitting in certain tasks.
-
-## Author
-
-BSCS Data Science Assignment 4 project.
